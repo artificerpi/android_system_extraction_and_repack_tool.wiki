@@ -1,0 +1,1 @@
+Welcome to the android_system_extraction_and_repack_tool wiki!
