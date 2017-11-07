@@ -1,3 +1,3 @@
-# How to convert HTC U11 firmware to another district.
+# Convert HTC U11 firmware to another official version.
 
 
