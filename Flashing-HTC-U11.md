@@ -1,5 +1,5 @@
 **Convert HTC U11 firmware to another official version.**
-- (tested in converting Mainland China version to HK)
+- (tested in converting Mainland China version to HK  Android version: 7.1.1; Software number: 1.27.400.9)
 
 ## OEM unlock
 ### Enable Developer options
