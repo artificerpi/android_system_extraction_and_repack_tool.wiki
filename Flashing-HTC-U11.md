@@ -83,3 +83,14 @@ Be cautious to use RUU from unofficial sites, it may make the flash fail, and yo
 
 If this unfortunatelly happens, try to flash the twrp recovery and the third ROM (I've tested this http://venomroms.com/downloads-htc-u11/ ROM file when fashing failed with a wrong Taiwang version ROM).
 
+## Problems and solutions
+- SetupWizard
+Sometimes if you have flashing a rom but your phone stopped at the setup wizard to get upgrade(maybe it's a bug), you can run following commands to remove the SetupWizard app:
+```
+adb reboot recovery
+adb shell mount /system
+adb shell rm -rf /system/priv-app/SetupWizard
+adb shell mv /system/priv-app/LineageOSSetupWizard /sdcard
+```
+or just disable it with: `ro.setupwizard.mode= DISABLED`
+
