@@ -85,6 +85,7 @@ If this unfortunatelly happens, try to flash the twrp recovery and the third ROM
 
 ## Problems and solutions
 - SetupWizard
+
 Sometimes if you have flashing a rom but your phone stopped at the setup wizard to get upgrade(maybe it's a bug), you can run following commands to remove the SetupWizard app:
 ```
 adb reboot recovery
