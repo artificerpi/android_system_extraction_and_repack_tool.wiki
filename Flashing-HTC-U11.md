@@ -24,7 +24,10 @@ For me, I've created a file `/etc/udev/rules.d/70-android.rules` with following 
 ```
 SUBSYSTEM=="usb", ATTR{idVendor}=="18d1", MODE="0666"
 ```
-Then, reboot your computer to make it work. You can test it by running `sudo $(which fastboot) devices`
+Then, reboot your computer to make it work. You can test it by running `sudo $(which fastboot) devices`. If you can get the information of your phone from the command line, that means it works.
+
+### Start flashing
+Make sure your phone is connected to your computer with the debug mode. Also *Please backup the data of your phone if needed**
 
 ## Get your phone rooted
 
