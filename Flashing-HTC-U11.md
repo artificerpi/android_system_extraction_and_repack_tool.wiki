@@ -80,5 +80,5 @@ Download the right official RUU file (corresponding to the current cid and mid f
 
 Be cautious to use RUU from unofficial sites, it may make the flash fail, and you phone can not boot.
 
-If this unfortunatelly happens, try to flash the twrp recovery and the third ROM (I've tested this 
+If this unfortunatelly happens, try to flash the twrp recovery and the third ROM (I've tested this http://venomroms.com/downloads-htc-u11/ ROM file when fashing failed with a wrong Taiwang version ROM).
 
