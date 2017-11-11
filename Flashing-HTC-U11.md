@@ -1,7 +1,11 @@
 **Convert HTC U11 firmware to another official version.**
 - (tested in converting Mainland China version to HK  Android version: 7.1.1; Software number: 1.27.400.9)
 
-## OEM unlock
+- Environment 
+Ubuntu 17.10 x86_64
+ADB tools from https://developer.android.com
+
+## Unlock bootloader
 ### Enable Developer options
 Open Setting -> About -> Software Information -> More -> Build number.
 Keep clicking `Build number`, then there will come a message that shows you have become a developer.
@@ -9,6 +13,17 @@ Keep clicking `Build number`, then there will come a message that shows you have
 ### OEM unlocking
 Now go back to the main screen of Settings, you will find there is a new item `Developer options` inserted
 Click it and enter this menu, enable `debug mode` and check the `OEM unlocking` box.
+
+### Unlock bootloader
+Go to https://www.htcdev.com/bootloader/ page and follow the official guide to unlock the bootloader.
+It should be mentioned that your should register an account with your email at first (gmail recommended, I've tested with outlook, but because of security policy the bin file is corrupted when trying to download it).
+Also, I've tested that you needn't reboot your phone to get the identifier token. Just connect your phone in debug mode and type `fastboot oem get_identifier_token` is okay.
+
+One thing should be mentioned is that if you are using linux, you should set up the adb driver.
+For me, I've created a file `/etc/udev/rules.d/70-android.rules` with following contents:
+```
+SUBSYSTEM=="usb", ATTR{idVendor}=="18d1", MODE="0666"
+```
 
 ## Get your phone rooted
 
