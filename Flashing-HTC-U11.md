@@ -24,6 +24,7 @@ For me, I've created a file `/etc/udev/rules.d/70-android.rules` with following 
 ```
 SUBSYSTEM=="usb", ATTR{idVendor}=="18d1", MODE="0666"
 ```
+Then, reboot your computer to make it work. You can test it by running `sudo $(which fastboot) devices`
 
 ## Get your phone rooted
 
