@@ -56,7 +56,7 @@ sudo $(which fastboot) flash recovery twrp.img
 
 - MagiskManager
 Download Magisk Manager apk from its github release page: https://github.com/topjohnwu/MagiskManager and install it in your phone.
-it will try to download the 
+It will try to download the Magisk zip file which you will use to root your phone later.
 
 Reboot to `recovery mode` and use twrp to install this patch file. 
 Then reboot to use MagiskManager to root your phone.
@@ -64,6 +64,7 @@ Then reboot to use MagiskManager to root your phone.
 ## S-OFF
 - sunshine
 Download and install sunshine to make your phone S-OFF: http://theroot.ninja/download.html .
+
 Note that you need to pay 25$ for using their services.
 
 ## Change `cid` and `mid` of your phone
