@@ -27,7 +27,7 @@ SUBSYSTEM=="usb", ATTR{idVendor}=="18d1", MODE="0666"
 Then, reboot your computer to make it work. You can test it by running `sudo $(which fastboot) devices`. If you can get the information of your phone from the command line, that means it works.
 
 ### Start flashing
-Make sure your phone is connected to your computer with the debug mode. Also *Please backup the data of your phone if needed*
+Make sure your phone is connected to your computer with the debug mode. Also **Please backup the data of your phone if needed, that's very important**
 
 ## Get your phone rooted
 
