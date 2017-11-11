@@ -26,14 +26,59 @@ SUBSYSTEM=="usb", ATTR{idVendor}=="18d1", MODE="0666"
 ```
 Then, reboot your computer to make it work. You can test it by running `sudo $(which fastboot) devices`. If you can get the information of your phone from the command line, that means it works.
 
-### Start flashing
-Make sure your phone is connected to your computer with the debug mode. Also **Please backup the data of your phone if needed, that's very important**
+When it's done, you will get the `Unlock_code.bin` file from your email attachment. Save it to somewhere (Be sure this file is not corrupted).
+
+### Start flashing (this may delete all data of your phone)
+Make sure your phone is connected to your computer with the debug mode. Also **please backup the data of your phone if needed, that's very important before staring.**
+
+- Enter `download` mode
+``` adb
+adb reboot download
+```
+- Backup your cid and mid (optional, it may be useful if you want go back to use the original version)
+``` bash
+# Please save the output in somewhere
+sudo $(which fastboot) oem readcid
+sudo $(which fastboot) oem readmid
+```
+- flashing
+``` 
+## Run this command for twice and make sure the output message is right
+sudo $(which fastboot) flash unlocktoken Unlock_code.bin
+```
 
 ## Get your phone rooted
+- flash twrp
+Download twrp recovery image from its official site: https://twrp.me/ , then flash recovery image with this command in `download mode`:
+``` bash
+sudo $(which fastboot) flash recovery twrp.img
+```
+
+- MagiskManager
+Download Magisk Manager apk from its github release page: https://github.com/topjohnwu/MagiskManager and install it in your phone.
+it will try to download the 
+
+Reboot to `recovery mode` and use twrp to install this patch file. 
+Then reboot to use MagiskManager to root your phone.
 
 ## S-OFF
+- sunshine
+Download and install sunshine to make your phone S-OFF: http://theroot.ninja/download.html .
+Note that you need to pay 25$ for using their services.
 
 ## Change `cid` and `mid` of your phone
+In `download mode`, run following commands
+
+- If you want your phone restore `OEM locked`, run following commands in S-OFF state:
+``` bash
+# this may also delete your data
+sudo $(which fastboot) oem lock
+```
 
 ## Flash the official RUU
+Download the right official RUU file (corresponding to the current cid and mid for your phone) and put it in an sd card, then reboot to download mode to flash it.
+
+Be cautious to use RUU from unofficial sites, it may make the flash fail, and you phone can not boot.
+
+If this unfortunatelly happens, try to flash the twrp recovery and the third ROM (I've tested this 
 
