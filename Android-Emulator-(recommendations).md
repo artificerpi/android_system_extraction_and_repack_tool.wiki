@@ -1,0 +1,2 @@
+- [Android Emulator](https://developer.android.com/studio/run/emulator.html)
+- [anbox](https://github.com/anbox/anbox) `For Linux`
